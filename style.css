@@ -1,0 +1,106 @@
+body {
+  margin: 0px;
+  background-color: #10335E;
+  color: white;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+
+}
+
+h2, h1, .logo, nav a {
+  font-family: 'Press Start 2P', cursive;
+}
+
+b {
+  color: #ffe600;
+}
+
+header {
+  background-color: #0C0B17;
+  padding: 1rem;
+  border-bottom: 2px solid #ffe600;
+  
+
+}
+
+.logo {
+  color: #FFEA00;
+  font-size: 1.5rem;
+  font-family: 'Press Start 2P';
+
+  
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  padding: 0;
+  margin: 0;
+
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 0.875rem;
+  transition: color 0.2s ease;
+  font-family: 'Press Start 2P';
+}
+
+nav a:hover {
+  color: #ffea00;
+}
+
+.chapter-1 {
+  position: relative;
+  background-image: url('assets/images/bg_chpter1.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 0; /* padding is now handled by the overlay */
+}
+
+.overlay {
+  background-color: rgba(8, 8, 8, 0.6); /* 60% transparency */
+  padding: 4rem 0;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  padding: 0 80px;
+  flex-wrap: wrap;
+}
+
+.left {
+  flex: 1;
+}
+
+.right img {
+  width: 250px;
+  border: 2px solid #ffe600;
+}
+
+.highlight {
+  color: #ffe600;
+}
+
+.btn-cta {
+  display: inline-block;
+  margin-top: 1rem;
+  background: #ffe600;
+  color: black;
+  padding: 0.6rem 1rem;
+  text-decoration: none;
+  font-size: 0.75rem;
+  box-shadow: 2px 2px #000;
+}
