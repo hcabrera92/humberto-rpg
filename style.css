@@ -8,11 +8,18 @@ body {
 
 }
 
-h2, h1, .logo, nav a {
+h2, h1, .logo, nav a, h3 {
   font-family: 'Press Start 2P', cursive;
 }
 
-b {
+p {
+  font-family: 'Inter';
+}
+
+
+h1 {
+  font-size: 2.25rem;
+  line-height: 120%;
   color: #ffe600;
 }
 
@@ -68,7 +75,7 @@ nav a:hover {
 }
 
 .overlay {
-  background-color: rgba(8, 8, 8, 0.6); /* 60% transparency */
+  background-color: rgba(8, 8, 8, 0.808); /* 60% transparency */
   padding: 4rem 0;
 }
 
@@ -79,15 +86,23 @@ nav a:hover {
   gap: 2rem;
   padding: 0 80px;
   flex-wrap: wrap;
+  
 }
 
 .left {
-  flex: 1;
+  font-size: 1.25rem;
+  line-height: 120%;
+  margin: 10px 25px;
+  max-width: 737px;
 }
 
+
+
 .right img {
-  width: 250px;
+  width: auto;
+  height: 518px;
   border: 2px solid #ffe600;
+  border-width: 3px;
 }
 
 .highlight {
@@ -95,12 +110,402 @@ nav a:hover {
 }
 
 .btn-cta {
-  display: inline-block;
+  display: inline-flex;
+  height: 44px;
+  justify-content: center;
+  align-items: center;
   margin-top: 1rem;
   background: #ffe600;
   color: black;
-  padding: 0.6rem 1rem;
+  padding: 0.625rem 0.625rem;
   text-decoration: none;
-  font-size: 0.75rem;
-  box-shadow: 2px 2px #000;
+  font-size: 1.25rem;
+  font-family: 'Press Start 2P';
+  border-radius: 6px;
 }
+
+.btn-cta:hover {
+  background-color: #191B31;
+  color: white;
+  border: 1px solid white; 
+
+ 
+  }
+
+
+  .intro-box {
+  background-color: rgba(0, 0, 0, 0.6); /* translucent black */
+  border: 1px solid #ffe600;
+  padding: 1.2rem;
+  margin: 1.5rem 0;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  line-height: 1.5rem;
+  max-width: 600px;
+}
+
+.name {
+  color: #ffe600;
+  font-weight: bold;
+}
+
+.chapter-2 {
+  padding: 4rem 0;
+
+}
+
+.chapter-2 h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.skill-card {
+  background-color: rgba(0, 0, 0, 0.5);
+  border: 2px solid #ffe600;
+  padding: 1rem;
+  border-radius: 6px;
+  box-shadow: 2px 2px 0 #000;
+  font-size: 0.75rem;
+}
+
+.skill-card ul {
+  color: white;
+}
+.green, .strategy { border-color: #00ff88; color: #00ff88; }
+.blue, .art  { border-color: #60A5FA; color: #60A5FA; }
+.purple { border-color: #c084fc; color: #c084fc; }
+.red { border-color: #F87171; color: #F87171; }
+.gold  { border-color: #FACC15; color: #FACC15; }
+.yellow { border-color: #ffe600; color: #ffe600; }
+
+
+.container2 {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 80px;
+}
+
+.skill-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+
+}
+
+.chapter-3{
+  padding: 4rem;
+  background-color: #13294D;
+}
+
+.container3 {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 auto;
+}
+
+.chapter-3 h1 { 
+  text-align: center;
+  margin-bottom: 2rem;
+  }
+
+  .project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+
+  .project-card {
+    background-color: rgba(0, 0, 0, 0.5);
+    min-height: 372px;
+    width: auto;
+    border: 2px solid;
+    padding: 1.625rem;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0.3rem;
+    font-size: 0.875
+  }
+
+  .user-centered {
+    border-color: #60A5FA ;
+  }
+
+  .nft-cause{
+    border-color: #FACC15;
+  }
+
+  .esports-director{
+    border-color: #C084FC;
+  }
+
+  .social-design {
+    border-color: #F87171;
+  }
+
+  .agile-research {
+    border-color: #00FF88;
+  }
+
+.userblue {
+  color: #60A5FA;
+}
+
+.useryellow {
+  color: #FACC15;
+}
+
+.userpurple {
+  color: #C084FC;
+}
+
+.userred {
+  color: #F87171;
+}
+
+.usergreen {
+  color: #00FF88;
+}
+
+
+.project-card img {
+  width: auto;
+  height: 160px;
+  border: 2px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+  .project-card .xp {
+  color: #00ff88;
+  font-family: 'Press Start 2P';
+  border-radius: 4px;
+}
+
+ .project-card .reason {
+  color: #c084fc;
+  font-family: 'Press Start 2P';
+}
+
+
+.chapter-4 {
+  padding: 4rem 80px;
+  text-align: center;
+}
+
+.stats-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 2rem;
+  padding: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+
+.character-card {
+  background: linear-gradient(to bottom, #5f3c8a, #ffcc00);
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 2px solid #10335e;
+  box-shadow: 2px 2px 0 #000;
+  position: relative;
+}
+
+.character-header {
+  font-family: 'Press Start 2P';
+  font-size: 0.625rem;
+  color: white;
+  background: #000842;
+  width: 100%;
+  padding: 0.5rem;
+  border-bottom: 2px solid #ffe600;
+  text-align: center;
+}
+
+.character-header img {
+  width: 32px;
+  height: 32px;
+  align-items: center;
+}
+
+.char-name {
+  color: #fff;
+}
+
+.character-img {
+  width: 100%;
+  height: auto;
+}
+
+.character-role {
+  font-family: 'Press Start 2P';
+  font-size: 0.5rem;
+  background: #ffe600;
+  color: #000;
+  padding: 0.5rem;
+  width: 100%;
+  text-align: center;
+}
+
+.stats-panel {
+  background-color: #011737;
+  border: 2px solid #ffe600;
+  flex: 1;
+  padding: 2rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.stat-block {
+  text-align: left;
+  margin-bottom: 2rem;
+}
+
+.stat-block h3 {
+  color: #6bcaff;
+  font-family: 'Press Start 2P';
+  font-size: 0.75rem;
+  margin-bottom: 1rem;
+}
+.stat-block p {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+  margin: 0.5rem 0;
+}
+.label {
+  font-family: 'Press Start 2P';
+  font-size: 0.625rem;
+  color: #ffe600;
+}
+.value {
+  font-family: 'Inter';
+  color: white;
+}
+
+.value.green {
+  color: #00ff9d;
+}
+
+.value.orange {
+  color: #ffb25d;
+}
+
+hr {
+  border: none;
+  border-top: 2px solid #e5e5e5;
+  margin: 1rem 0;
+}
+
+.chapter-5 {
+  padding: 6rem 0;
+  background-image: url('assets/images/bg_cta.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  text-align: center;
+  color: white;
+}
+
+.chapter-5 h1 {
+  font-family: 'Press Start 2P';
+  color: #ffe600;
+  font-size: 2rem;
+  margin-bottom: 3rem;
+}
+
+.quest-box {
+  background-color: rgba(0, 0, 0, 0.7);
+  border: 2px solid #ffe600;
+  border-radius: 4px;
+  padding: 2.5rem 2rem;
+  margin: 0 auto;
+  max-width: 720px;
+}
+
+.quest-box h2 {
+  font-family: 'Press Start 2P';
+  color: #ffe600;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.quest-quote {
+  font-family: 'Press Start 2P';
+  font-size: 1rem;
+  color: #00ffcc;
+  margin-bottom: 1.5rem;
+}
+
+.quest-description {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #e0e0e0;
+  margin-bottom: 2rem;
+}
+
+.highlight-green {
+  color: #00ffcc;
+  font-weight: bold;
+}
+
+.quest-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.quest-buttons a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: 'Press Start 2P';
+  font-size: 0.75rem;
+  text-decoration: none;
+  padding: 0.75rem 1.2rem;
+  border-radius: 6px;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-call {
+  background-color: #ffe600;
+  color: black;
+}
+
+.btn-call:hover {
+  background-color: #191B31;
+  color: white;
+  border: 1px solid white;
+}
+
+.btn-linkedin {
+  background-color: #0a66c2;
+  color: white;
+}
+
+.btn-linkedin:hover {
+  background-color: #084b9a;
+}
+
+.quest-buttons img {
+  width: 20px;
+  height: 20px;
+}
+
